@@ -21,3 +21,25 @@
 ![image](https://github.com/user-attachments/assets/72ad8412-ceb4-4428-9798-d9f973e99c61)
 
 ![image](https://github.com/user-attachments/assets/58ac7ec4-7474-4aa4-91e9-1eb5cd5a4e8f)
+
+## Action Bar 2
+
+![image](https://github.com/user-attachments/assets/18934883-4120-4ca9-af5a-7d2caaf9b043)
+
+## Action Bar 3
+
+![image](https://github.com/user-attachments/assets/8c376b6e-0e83-43ba-962d-38c8dfc08b6a)
+
+## Action Bar 4
+
+![image](https://github.com/user-attachments/assets/e33c8ccf-bf58-4ccd-b050-9e7330c9df73)
+
+## Action Bar 5
+
+![image](https://github.com/user-attachments/assets/23bebf54-f358-4913-ba7b-fb4cf35396de)
+
+## Chat
+
+![image](https://github.com/user-attachments/assets/51ff16b0-da25-4954-94ad-cba456d1198c)
+
+## Targeting
