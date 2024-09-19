@@ -65,3 +65,7 @@
 ## Ping System
 
 ![image](https://github.com/user-attachments/assets/e53cbb8d-c621-4ae6-9767-619252ba7c7b)
+
+## Miscellaneous
+
+![image](https://github.com/user-attachments/assets/bec5a74d-7b12-42bf-acb9-c7fdd30d62b0)
