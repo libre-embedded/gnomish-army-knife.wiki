@@ -24,6 +24,8 @@ Abilities that can be used on both friendly and enemy targets. The below macros 
 
 The conditional `/targetfriend` and `/targetenemy` ensures that a new target isn't erroneously selected.
 
+**Question**: would it make sense to add `[harm]`/`[help]` conditionals to the `/cleartarget` clause? Unclear if this would even do anything, perhaps prevent clearing target if no enemy could even be targeted? (needs to be tested)
+
 ### Harm (Bar 1)
 
 ```
