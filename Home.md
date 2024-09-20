@@ -3,3 +3,35 @@ Initial idea for project: https://github.com/vkottler/workspace/issues/30.
 # Resources
 
 * https://kenney.nl/assets/input-prompts
+
+# Macro Musings
+
+## `help` and `harm`
+
+I'm currently playing with this convention: enable action bars such that the "main" bar can only toggle between 1 and 2. Consider bar 2 the "help" bar and bar 1 the "harm" bar, pick a convenient keybind for swapping between them and allow soft targeting to take the wheel most of the time (in team fight frays).
+
+When healing I find this helps my APM and thus throughput. Targeting is a huge challenge in World of Warcraft. I've found that putting less mental bandwidth towards targeting (especially in some kind of support role where optimal play involves dishing out abilities to all players in a match, not just teammates or enemies) makes the game a lot more fun.
+ 
+## Binal Abilities
+
+Abilities that can be used on both friendly and enemy targets. The below macros can be used to coerce whether a friendly or enemy target is preferred, and the `/cleartarget` clause ensures that soft targeting is in control after invoking these macros.
+
+The conditional `/targetfriend` and `/targetenemy` ensures that a new target isn't erroneously selected.
+
+### Harm (Bar 1)
+
+```
+#showtooltip Penance
+/targetenemy [help]
+/cast [harm] Penance
+/cleartarget
+```
+
+### Help (Bar 2)
+
+```
+#showtooltip Penance
+/targetfriend [harm]
+/cast [help] Penance
+/cleartarget
+```
