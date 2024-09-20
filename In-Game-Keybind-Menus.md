@@ -1,3 +1,9 @@
+# 09/20/2024
+
+Need to curate a list of menu binds that are worth having accessible via controller, or _maybe_ go through the effort to sub-menu-to-shit basically everything you can bind? That could be interesting..
+
+Need to test out some of the sub-menu reWASD features, tweak delays and other parameters.
+  
 # 09/18/2024
 
 *Disclaimer*: game was reset to default binds and then controller binds were added. Mostly looking to get a snapshot of each unique interaction that can be bound (more the objective than to snapshot actual binds).
