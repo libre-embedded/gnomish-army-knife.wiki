@@ -15,6 +15,8 @@ I'm currently playing with this convention: enable action bars such that the "ma
 Consider bar 2 the "help" bar and bar 1 the "harm" bar, pick a convenient keybind for swapping between them and allow soft targeting to take the wheel most of the time (in team fight frays).
 
 When healing I find this helps my APM and thus throughput. Targeting is a huge challenge in World of Warcraft. I've found that putting less mental bandwidth towards targeting (especially in some kind of support role where optimal play involves dishing out abilities to all players in a match, not just teammates or enemies) makes the game a lot more fun.
+
+**The point**: with a dedicated bar for "help" and "harm" it's often not necessary to maintain macros for these pairs because abilities can be placed on bars directly. This opens up additional character-specific macro slots.
  
 ## Binal Abilities
 
