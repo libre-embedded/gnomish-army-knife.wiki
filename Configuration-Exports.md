@@ -18,6 +18,17 @@
 
 # Myslot
 
-## Key Binding & Macro
+## General Macros
 
-todo
+![image](https://github.com/user-attachments/assets/c25995fe-4e04-46a6-9a3a-d787eb7058ae)
+
+```
+KlYEFv/dZLEaKAoCMTQSGCNzaG93dG9vbHRpcCAxNAovdXNlIDE0ChgBIgYx
+MzQ1MDEaLQoGYSBMQiBBEhgjc2hvd3Rvb2x0aXAgMTMKL3VzZSAxMwoYAiIH
+MTMyMjcyMBo+CgZhIExUIEESKiNzaG93dG9vbHRpcCBIZWFsdGhzdG9uZQov
+dXNlIEhlYWx0aHN0b25lChgDIgYxMzQ0MDAaKwoEYSBSQhIZL3N0b3BjYXN0
+aW5nCi9jYW5jZWxmb3JtChgEIgYxMzQzMzEaXwoFYm9vbXkSTCNzaG93dG9v
+bHRpcCBNb29ua2luIEZvcm0KL2Nhc3QgW25vZm9ybTo0XSBNb29ua2luIEZv
+cm0KL2Nhc3QgW2Zvcm06NF0gRmxhcAoYBSIGMTM0NDAwGigKAmdnEhgvcnVu
+IExlYXZlQmF0dGxlZmllbGQoKQoYBiIGMTM0NDAwcCp6CFBoZGludGhj
+```
