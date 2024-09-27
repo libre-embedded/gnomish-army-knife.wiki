@@ -30,8 +30,6 @@
 
 ## Balance
 
-## Balance
-
 ![image](https://github.com/user-attachments/assets/8528e50c-86c0-4f76-803c-903f915bff6b)
 
 ![image](https://github.com/user-attachments/assets/0a5c83a3-062c-431b-9b36-679028332aaf)
