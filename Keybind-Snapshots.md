@@ -8,7 +8,7 @@
 
 ## Beast Mastery
 
-![image](https://github.com/user-attachments/assets/1c20148e-35ed-4812-b2ae-1892517c1171)
+![image](https://github.com/user-attachments/assets/aefebd75-160f-49fa-b9f4-ce36e543cfac)
 
 # Priest
 
