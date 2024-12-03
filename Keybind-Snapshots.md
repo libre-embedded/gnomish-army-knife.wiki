@@ -4,6 +4,12 @@
 
 ![image](https://github.com/user-attachments/assets/603d6f93-ada7-4ca3-a0d2-e14c6089fdac)
 
+# Hunter
+
+## Beast Mastery
+
+![image](https://github.com/user-attachments/assets/1b6c16a5-fda7-4ca1-8194-2a29c83388d9)
+
 # Priest
 
 ## Discipline
