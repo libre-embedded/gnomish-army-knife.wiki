@@ -1,3 +1,5 @@
+Mounting external drives in WSL: https://superuser.com/questions/1360276/cannot-access-external-drive-in-windows-10-linux-subsystem-bash
+
 Initial idea for project: https://github.com/vkottler/workspace/issues/30.
 
 # Resources
