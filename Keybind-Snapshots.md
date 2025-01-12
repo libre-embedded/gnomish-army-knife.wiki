@@ -1,3 +1,9 @@
+# Warlock
+
+## Affliction
+
+![image](https://github.com/user-attachments/assets/cb475d0e-2ad7-4f62-81f0-05810163ad0a)
+
 # Concept
 
 ![image](https://github.com/user-attachments/assets/bb67778b-a808-44f8-8717-bc14e740a396)
