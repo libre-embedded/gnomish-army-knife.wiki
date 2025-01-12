@@ -4,17 +4,19 @@
 
 ![image](https://github.com/user-attachments/assets/f3d30238-ae9a-4ebb-bad7-5b1c0468b123)
 
+# Hunter
+
+## Beast Mastery
+
+![image](https://github.com/user-attachments/assets/f9a5df1c-9c63-4202-8a38-610ed70d5a7b)
+
 # Concept
 
 ![image](https://github.com/user-attachments/assets/bb67778b-a808-44f8-8717-bc14e740a396)
 
 ![image](https://github.com/user-attachments/assets/603d6f93-ada7-4ca3-a0d2-e14c6089fdac)
 
-# Hunter
 
-## Beast Mastery
-
-![image](https://github.com/user-attachments/assets/aefebd75-160f-49fa-b9f4-ce36e543cfac)
 
 # Priest
 
