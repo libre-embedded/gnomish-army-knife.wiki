@@ -2,7 +2,7 @@
 
 ## Affliction
 
-![image](https://github.com/user-attachments/assets/cb475d0e-2ad7-4f62-81f0-05810163ad0a)
+![image](https://github.com/user-attachments/assets/f3d30238-ae9a-4ebb-bad7-5b1c0468b123)
 
 # Concept
 
