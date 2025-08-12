@@ -1,0 +1,1 @@
+tier set bonuses: https://www.wowhead.com/news/all-season-3-tier-set-bonuses-datamined-377338
